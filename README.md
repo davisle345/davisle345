@@ -8,7 +8,7 @@
 
 ---
 
-## 💻 About Me
+## 👨‍💻 About Me
 
 - A San Jose State University (SJSU) alumni
 - B.S. in Management Information Systems (MIS)

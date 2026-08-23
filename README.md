@@ -1,8 +1,6 @@
-# Hi there, I'm Davis 👋
+# Hey, I'm Davis 🫠
 
-🖥️ **IT Operations Analyst** managing devices, identity, cloud, and security for a fast-moving SaaS company
-☁️ Cloud · Identity & Access · Endpoint Security · Automation
-🎓 Pursuing my M.S. in Data Analytics (Data Engineering) @ WGU
+IT Operations Analyst managing devices, identity, cloud, and security for a fast-growing SaaS team. Heavy focus on automation, IAM, and keeping compliance audit-ready. Pursuing an M.S. in Data Analytics @ WGU.
 
 [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-davisle345-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/davisle345)
 

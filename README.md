@@ -6,7 +6,7 @@ IT Operations Analyst managing devices, identity, cloud, and security for a fast
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
 - A San Jose State University (SJSU) alumni
 - B.S. in Management Information Systems (MIS)
@@ -17,7 +17,7 @@ Open to **Systems Administrator, IT Engineer, and Cloud/IT Operations** roles in
 
 ---
 
-## 🛠️ What I Work With
+## Skills
 
 **Cloud & Infrastructure**
 
@@ -51,7 +51,7 @@ Open to **Systems Administrator, IT Engineer, and Cloud/IT Operations** roles in
 
 ---
 
-## 🚀 Things I've Built
+## Projects
 
 - 🔐 **[SSL/TLS Certificate Rotation Automation](https://github.com/davisle345/ssl-cert-rotation)** (PowerShell · AWS)
   — automates certificate *deployment* on IIS: pulls a PFX from S3, imports it with secure key
@@ -71,8 +71,4 @@ Open to **Systems Administrator, IT Engineer, and Cloud/IT Operations** roles in
 
 ---
 
-## 📫 Let's Connect
-
-🌐 [LinkedIn](https://www.linkedin.com/in/davisle345)
-
-Thanks for stopping by!
+No one knows what the future holds. That’s why its potential is infinite.

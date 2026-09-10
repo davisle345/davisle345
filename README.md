@@ -33,18 +33,21 @@ Open to **Systems Administrator, IT Engineer, and Cloud/IT Operations** roles in
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-**Tools & Collaboration**
-
-![Google Workspace](https://img.shields.io/badge/Google%20Workspace-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
-
-**Identity, Security & Compliance**
+**Identity, Security & Operations**
 
 ![JumpCloud](https://img.shields.io/badge/JumpCloud-3B82F6?style=for-the-badge)
+![Google Workspace](https://img.shields.io/badge/Google%20Workspace-4285F4?style=for-the-badge&logo=google&logoColor=white)
 ![Qualys](https://img.shields.io/badge/Qualys-ED2E26?style=for-the-badge)
 ![Trend Micro](https://img.shields.io/badge/Trend%20Micro-D71920?style=for-the-badge)
 ![Vanta](https://img.shields.io/badge/Vanta%20(SOC%202%20%2F%20HIPAA)-6457F9?style=for-the-badge)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+
+**Networking, Email & Certificates**
+
+![DNS](https://img.shields.io/badge/DNS-2188FF?style=for-the-badge&logo=cloudflare&logoColor=white)
+![PKI / TLS](https://img.shields.io/badge/PKI%20%2F%20TLS-1A7F37?style=for-the-badge&logo=letsencrypt&logoColor=white)
+![SPF · DKIM · DMARC](https://img.shields.io/badge/SPF%20%C2%B7%20DKIM%20%C2%B7%20DMARC-009688?style=for-the-badge)
+![SendGrid](https://img.shields.io/badge/SendGrid-1A82E2?style=for-the-badge&logo=sendgrid&logoColor=white)
 
 ---
 

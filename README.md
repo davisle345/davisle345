@@ -53,21 +53,29 @@ Open to **Systems Administrator, IT Engineer, and Cloud/IT Operations** roles in
 
 ## Projects
 
-- 🔐 **[SSL/TLS Certificate Rotation Automation](https://github.com/davisle345/ssl-cert-rotation)** (PowerShell · AWS)
-  — automates certificate *deployment* on IIS: pulls a PFX from S3, imports it with secure key
-  handling, verifies the key before re-pointing every HTTPS binding, and cleans up so no private key
-  is left on disk. Includes a manual runbook for Nginx/Linux.
+### [DDQ RAG Assistant](https://github.com/davisle345/ddq-rag-assistant)
 
-- 🤖 **[DDQ RAG Assistant](https://github.com/davisle345/ddq-rag-assistant)** (Python · Claude on AWS Bedrock · Hybrid search · AWS EC2)
-  — fills due diligence and security questionnaires from a company's approved past answers. Upload a Word, Excel
-  or PDF questionnaire and get the same file back filled in, with a short list of what still needs a person and the
-  past answer behind every response. The version I built and deployed on EC2 at work cut turnaround from two to three
-  days or more to the same day. Includes tests, CI and fictional sample data.
-- 📊 **[Service Desk Analytics](https://github.com/davisle345/service-desk-analytics)** (Python · pandas · Streamlit · SQLite)
-  — turns years of raw IT support tickets into an interactive dashboard that shows what's driving the
-  workload, how fast issues get resolved, and where automation would pay off. Sanitizes the export
-  first (identities hashed, free text dropped), computes service KPIs and SLA compliance, and
-  generates an automated performance report. Built on real, fully anonymized tickets.
+Fills in due diligence and security questionnaires from a company's past approved answers, and flags anything it
+isn't sure about for a person to check. I built the original at work and deployed it on AWS EC2 for the IT team,
+where it cut turnaround from two to three days to the same day. This repo is a smaller rebuild with fictional data.
+
+**Built with:** Python, Claude on AWS Bedrock, hybrid search (embeddings and BM25), AWS EC2
+
+### [SSL/TLS Certificate Rotation](https://github.com/davisle345/ssl-cert-rotation)
+
+A PowerShell script that installs a renewed certificate on IIS servers. It pulls the certificate from S3, checks
+the private key before moving each HTTPS site over, and leaves no key on disk afterwards. Includes a manual runbook
+for Nginx on Linux.
+
+**Built with:** PowerShell, AWS S3, IIS
+
+### [Service Desk Analytics](https://github.com/davisle345/service-desk-analytics)
+
+A dashboard built from years of real IT support tickets, anonymized first. It shows what drives the workload, how
+quickly tickets get resolved, SLA compliance, and which requests are worth automating, and it generates a
+performance report.
+
+**Built with:** Python, pandas, Streamlit, SQLite
 
 ---
 

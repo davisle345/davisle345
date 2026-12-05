@@ -61,8 +61,8 @@ Open to **Systems Administrator, IT Engineer, and Cloud/IT Operations** roles in
 - 🤖 **[DDQ RAG Assistant](https://github.com/davisle345/ddq-rag-assistant)** (Python · Claude on AWS Bedrock · Hybrid search · AWS EC2)
   — fills due diligence and security questionnaires from a company's approved past answers. Upload a Word, Excel
   or PDF questionnaire and get the same file back filled in, with a short list of what still needs a person and the
-  past answer behind every response. The version I built and deployed on EC2 at work cut a questionnaire from about
-  a day of work to an hour or two. Includes tests, CI and fictional sample data.
+  past answer behind every response. The version I built and deployed on EC2 at work cut a questionnaire from two to
+  three days or more to about a day, with a first draft in under a minute. Includes tests, CI and fictional sample data.
 - 📊 **[Service Desk Analytics](https://github.com/davisle345/service-desk-analytics)** (Python · pandas · Streamlit · SQLite)
   — turns years of raw IT support tickets into an interactive dashboard that shows what's driving the
   workload, how fast issues get resolved, and where automation would pay off. Sanitizes the export
